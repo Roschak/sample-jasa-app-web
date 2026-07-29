@@ -661,7 +661,7 @@ Always verify bug fixes.
 
 Always maintain test coverage.
 
-Always keep tests deterministic.
+Always keep tests deterministic. 
 
 Always write production-ready tests.
 
